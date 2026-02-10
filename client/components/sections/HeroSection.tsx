@@ -1,6 +1,5 @@
 import Header from "@/components/sections/Header";
 import FeaturedCakesSection from "@/components/sections/FeaturedCakesSection";
-
 export default function HeroWithFeatured() {
   return (
     <section className="relative overflow-hidden">

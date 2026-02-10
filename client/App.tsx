@@ -6,6 +6,10 @@ import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
+import TorturiNunti from "./pages/categorii/TorturiNunti.tsx";
+import TorturiCumatrie from "./pages/categorii/TorturiCumatrie.tsx";
+import TorturiLaComanda from "./pages/categorii/TorturiComanda.tsx";
+import Contact from "./pages/comanda.tsx";
 import Patiserie from "./pages/Patiserie.tsx";
 import Index from "./pages/Index";
 import Categorii from "./pages/Categorii.js";
@@ -24,20 +28,19 @@ const App = () => (
           <Route path="/categorii" element={<Categorii />} />
           <Route
             path="/categorii/torturi-la-comanda"
-            element={<div>Torturi la comandă</div>}
+            element={<TorturiLaComanda />}
           />
-          <Route
-            path="/categorii/torturi-nunti"
-            element={<div>Torturi pentru nunți</div>}
-          />
+
           <Route
             path="/categorii/torturi-cumatrie"
-            element={<div>Torturi pentru cumătrii</div>}
+            element={<TorturiCumatrie />}
           />
+          <Route path="/comanda" element={<Contact />} />
           <Route path="/placintaria" element={<Placintaria />} />
           <Route path="/patiserie" element={<Patiserie />} />
           <Route path="/desprenoi" element={<DespreNoi />} />
-          {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
+          <Route path="/categorii/torturi-nunti" element={<TorturiNunti />} />
+
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>

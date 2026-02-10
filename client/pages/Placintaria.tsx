@@ -9,7 +9,7 @@ type Product = {
   image: string;
   title: string;
   description: string;
-  rating: number;
+
   tag: "Sărat" | "Dulce";
 };
 
@@ -20,7 +20,7 @@ const placinte: Product[] = [
     title: "Plăcintă cu brânză",
     description:
       "Foi subțiri, rumenite, cu umplutură cremoasă de brânză. Gust clasic, făcut ca acasă.",
-    rating: 4.82,
+
     tag: "Sărat",
   },
   {
@@ -29,7 +29,7 @@ const placinte: Product[] = [
     title: "Plăcintă cu cartofi",
     description:
       "Umplutură generoasă de cartofi bine asezonați, în foi fragede și aurii.",
-    rating: 4.71,
+
     tag: "Sărat",
   },
   {
@@ -38,7 +38,7 @@ const placinte: Product[] = [
     title: "Plăcintă cu varză",
     description:
       "Varză călită aromată, învelită în foi subțiri, perfect rumenite.",
-    rating: 4.69,
+
     tag: "Sărat",
   },
   {
@@ -47,7 +47,7 @@ const placinte: Product[] = [
     title: "Plăcintă cu ciuperci",
     description:
       "Ciuperci fragede cu verdeață și condimente, într-o plăcintă fragedă și sățioasă.",
-    rating: 4.66,
+
     tag: "Sărat",
   },
   {
@@ -56,7 +56,7 @@ const placinte: Product[] = [
     title: "Plăcintă cu mere",
     description:
       "Mere caramelizate, scorțișoară și foi crocante. Desertul perfect pentru orice moment.",
-    rating: 4.86,
+
     tag: "Dulce",
   },
   {
@@ -65,7 +65,7 @@ const placinte: Product[] = [
     title: "Plăcintă cu vișine",
     description:
       "Vișine aromate, ușor acrișoare, echilibrate cu un aluat fraged și rumen.",
-    rating: 4.78,
+
     tag: "Dulce",
   },
   {
@@ -74,7 +74,7 @@ const placinte: Product[] = [
     title: "Plăcintă cu dovleac",
     description:
       "Dovleac dulce și parfumat, cu note de scorțișoară, în foi fine și crocante.",
-    rating: 4.74,
+
     tag: "Dulce",
   },
   {
@@ -83,7 +83,7 @@ const placinte: Product[] = [
     title: "Plăcintă cu ciocolată",
     description:
       "Umplutură cremoasă de ciocolată, pentru cei care vor ceva intens și decadent.",
-    rating: 4.73,
+
     tag: "Dulce",
   },
 ];
@@ -150,7 +150,8 @@ export default function Placintaria() {
                     key={t}
                     onClick={() => setFilter(t)}
                     className={[
-                      "h-11 px-5 rounded-full text-[12px] font-medium border shadow-sm transition",
+                      "h-11 px-6 min-w-[92px] whitespace-nowrap rounded-full text-[12px] font-medium border shadow-sm transition",
+                      "flex items-center justify-center",
                       filter === t
                         ? "bg-black text-white border-black/10"
                         : "bg-white/80 text-black/70 border-black/10 hover:bg-white",
@@ -184,7 +185,6 @@ export default function Placintaria() {
                   image={p.image}
                   title={p.title}
                   description={p.description}
-                  rating={p.rating}
                   ctaVariant="dark"
                 />
               </div>
